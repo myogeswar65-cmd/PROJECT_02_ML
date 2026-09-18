@@ -1,9 +1,6 @@
 # ❤️ Heart Disease Prediction using Machine Learning
 
 ## 📌 Project Overview
-
-This project is developed as part of the **Pluto Academy AI & ML Internship Program**.
-
 The objective of this project is to build a machine learning classification system that predicts the presence of heart disease using patient medical attributes.
 
 Three different machine learning algorithms are trained, evaluated, and compared to identify the best-performing model.
@@ -190,6 +187,3 @@ The final model provides a reliable approach for predicting heart disease risk f
 # 👨‍💻 Author
 
 **Maddikuntla Yogeswar**
-
-AI & Machine Learning Internship  
-Pluto Academy
